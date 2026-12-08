@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        class Bank{
+            constructor(name , bankName , Balance){
+                this.name = name;
+                this.bankName = bankName;
+                this.Balance = Balance;
+            }
+            PrintInfo(){
+                document.write("Hello ",this.name," <br>Welcome to ",this.bankName," <br>Your bank Balance is : ",this.Balance);
+            }
+        }
+        let a = prompt("Enter your Name : ");
+        let b = prompt("Enter your Bank Name : ");
+        let c = prompt("Enter Your Balance : ");
+        let x = new Bank(a,b,c);
+        x.PrintInfo();
+    </script>
+</body>
+</html>

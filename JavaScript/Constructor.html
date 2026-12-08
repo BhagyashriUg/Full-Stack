@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        class FullName{
+            
+            constructor(name,surname){
+                this.name = name;
+                this.surname = surname;
+            }
+            PrintName(){
+                document.write("Your Full Name is : ",this.name," ",this.surname);
+            }
+        }
+        let a = prompt("Enter Your First Name : ");
+        let b = prompt("Enter Your Surname : ");
+        let x = new FullName(a,b);
+        x.PrintName();
+    </script>
+</body>
+</html>

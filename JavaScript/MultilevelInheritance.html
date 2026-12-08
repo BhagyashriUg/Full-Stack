@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        // director -> company name , manager -> salary , name , employee -> name ,salary
+        class Employee{
+            PrintInfo2(){
+                document.write("<br>Employee Name : ",this.Ename," Employee Salary : ",this.Esalary);
+            }
+        }
+        class Manager extends Employee{
+            PrintInfo1(){
+                document.write("<br>Manager Name : ",this.Mname," Manager Salary : ",this.Msalary);
+            }
+        }
+        class Director extends Manager{
+            constructor(CmpName ,Mname,Msalary,Ename , Esalary){
+                super(CmpName);
+                this.CmpName = CmpName;
+                this.Mname = Mname;
+                this.Msalary = Msalary;
+                this.Ename = Ename;
+                this.Esalary = Esalary;
+            }
+            PrintInfo(){
+                document.write("<br>Company : ",this.CmpName);
+            }
+        }
+        
+        
+        let a = prompt("Enter company Name : ");
+        let b = prompt("Enter Manager Name : ");
+        let c = prompt("Enter Manager Salary : ");
+        let d = prompt("Enter Employee Name : ");
+        let e = prompt("Enter Employee Salary : ");
+        let x = new Director(a,b,c,d,e);
+        x.PrintInfo();
+        x.PrintInfo1();
+        x.PrintInfo2();
+    </script>
+</body>
+</html>

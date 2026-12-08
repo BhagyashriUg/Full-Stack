@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        class Parent{
+            constructor(name,roll,marks){
+                this.name = name;
+                this.roll = roll;
+                this.marks = marks;
+            }
+            Print(){
+                document.write("Name : ",this.name);
+                document.write("<br>Roll No : ",this.roll);
+                document.write("<br>Marks : ",this.marks);
+            }
+        }
+
+        class Child extends Parent{
+            Print1(){
+                if(this.marks<36){
+                    document.write("<br>Failed");
+                }
+                else{
+                    document.write("<br>Passed !!!");
+                }
+            }
+        }
+        let a = prompt("Enter Your Name : ");
+        let b = prompt("Enter your Roll No : ");
+        let c = prompt("Enter Marks : ");
+        let x = new Child(a,b,c);
+        x.Print();
+        x.Print1();
+    </script>
+</body>
+</html>
