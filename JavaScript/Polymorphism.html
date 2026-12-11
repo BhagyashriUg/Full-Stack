@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        class Animal{
+            Sound(){
+                document.write("<br>Animal Makes a Sound");
+            }
+        }
+        class Cat extends Animal{
+            Sound(){
+                document.write("<br>Cat Meows");
+            }
+        }
+        class Dog extends Animal{
+            Sound(){
+                super.Sound();
+                document.write("<br>Dog Barks");
+            }
+            
+        }
+        let x = new Cat();
+        x.Sound();
+
+        let y = new Dog();
+        y.Sound();
+    </script>
+</body>
+</html>

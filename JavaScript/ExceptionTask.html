@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        function Result(){
+            let percentage = prompt("Enter Your Percentage : ");
+            try{
+                if(percentage>=75 && percentage<=100){
+                console.log("Grade A");
+                }
+                else if(percentage>= 50 && percentage<75){
+                    console.log("Grade B");
+                }
+                else if(percentage>=35 && percentage<50){
+                    console.log("Grade C");
+                }
+                else if(percentage<35 && percentage>=0){
+                    console.log("Failed");
+                }
+                else{
+                    throw new Error("Invalid Percentage Entered");
+                }
+            }
+            catch(error){
+                console.error(error.message);
+            }
+        }
+        Result();
+    </script>
+</body>
+</html>

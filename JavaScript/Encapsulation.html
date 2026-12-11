@@ -1,0 +1,58 @@
+<!-- hiding data with private using # changing balance wihtout letting user 
+ change balance only getter setter methods can access balance  -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        class BankAcc{
+            #balance;
+            constructor(bal){
+                this.#balance = bal;
+            }
+            GetBalance(){
+                return this.#balance;
+            }
+            deposite(balance){
+                let x = prompt("Enter Amount to Deposite : ");
+                balance = parseInt(balance) + parseInt(x);
+                this.#balance = balance;
+            }
+            withdraw(balance){
+                let y = prompt("Enter Amount to Withdraw : ");
+                if(y>this.#balance){
+                    alert("Low Balance");
+                }
+                else{
+                    this.#balance = this.#balance-y;
+                }
+            }
+        }
+        let obj = new BankAcc(1000);
+        let Bal = obj.GetBalance();
+        let choice;
+        do{
+            choice = prompt("Enter Your Choice \n1.Check Balance\n2.Deposite Money\n3.Withdraw Money\n4.Exit");
+            if(choice == 1){
+                alert("Your Balance is : "+obj.GetBalance());
+            }
+            else if(choice==2){
+                obj.deposite(Bal);
+            }
+            else if(choice==3){
+                obj.withdraw(Bal);
+            }
+            else if(choice==4){
+                alert("Thank You");
+            }
+            else{
+                alert("Invalid Choice");
+            }
+        }while(choice != 4);
+    </script>
+</body>
+</html>

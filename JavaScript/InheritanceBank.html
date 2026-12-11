@@ -1,0 +1,82 @@
+<!-- //account ->constructor check balance , name form user
+//saving account -> parent class deposite money 
+//child -> withdraw method -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    
+</head>
+<body>
+    <script>
+        class Account{
+            constructor(){
+                this.name = prompt("Enter Name of Account Holder : ");
+                this.balance = prompt("Enter Account Balance : ");
+            }
+            getName(){
+                return this.name;
+            }
+            getBal(){
+                return this.balance;
+            }
+            checkBal(){
+                alert("Your Balance is : "+this.balance);
+            }
+            UpdateBal(updatedBal){
+                this.balance = updatedBal;
+            }
+        }
+        class SavingAcc{
+            Deposite(b){
+                let depositeAmt = prompt("Enter Amount You want to deposite : ");
+                return b = parseInt(b)+parseInt(depositeAmt);
+            }
+        }
+        class Withdraw extends SavingAcc{
+            Withdraw(b){
+                let WithdrawAmt = prompt("Enter Amount You want to Withdraw : ");
+                if(WithdrawAmt<=b){
+                   return b = parseInt(b)-parseInt(WithdrawAmt);
+                }
+                else{
+                    alert("Low Balance");
+                    return b;
+                }
+            }
+        }
+        let x = new Account();
+        let a = x.getName();
+        let b = x.getBal();
+        alert("Hello "+a);
+        let y = new Withdraw();
+        let choice;
+        do{
+            choice = prompt("1 . Display Balance\n2 . Deposite Money\n3 . Withdraw Cash\n4 . Exit \nEnter Your Choice : ")
+            if(choice == 1){
+                x.checkBal();
+            }
+            else if(choice == 2){
+                let afterdepoBal = y.Deposite(b);
+                b = afterdepoBal;
+                x.UpdateBal(b);
+            }
+            else if(choice == 3){
+                let afterWithdrwalBal = y.Withdraw(b);
+                b = afterWithdrwalBal;
+                x.UpdateBal(b);
+            }
+            else if(choice == 4){
+                alert("Thank You !");
+            }
+            else{
+                alert("Invalid Choice");
+            }
+        }while(choice != 4);
+        
+
+    </script>
+</body>
+</html>

@@ -20,8 +20,9 @@
         }
         class Director extends Manager{
             constructor(CmpName ,Mname,Msalary,Ename , Esalary){
-                super(CmpName);
-                this.CmpName = CmpName;
+                super();
+                //super is used when we don't want child class to look for variable or function within itself and look for it in parent
+                this.CmpName = CmpName; 
                 this.Mname = Mname;
                 this.Msalary = Msalary;
                 this.Ename = Ename;

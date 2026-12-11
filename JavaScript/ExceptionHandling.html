@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        function Voting(){
+            try{
+                let age = prompt("Please Enter Your Age : ");
+                if(age >= 18){
+                    console.log("You are eligible to vote.");
+                }
+                else{
+                    throw new Error("You are Minor");
+                }
+            }catch(error){
+                console.error(error.message);
+            }
+        }
+        Voting();
+    </script>
+</body>
+</html>
