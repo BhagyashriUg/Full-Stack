@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+                background-image:linear-gradient(rgb(16, 77, 134),skyblue);
+                min-height: 100vh;
+            }
+       #form{
+        background-color: rgb(255, 255, 255);
+        margin-top: 150px;
+        border: 1px solid black;
+        width: 400px;
+        margin-left: 450px;
+        border-radius: 20px;
+        padding: 10px;
+        h1{
+            text-align: center;
+        }
+        input{
+            width: 380px;
+            margin-bottom: 5px;
+            height: 20px;
+        }
+        button{
+            margin-left: 160px;
+            margin-top: 10px;
+            color: black;
+            font: bold;
+            background-color: 
+            rgb(183, 215, 231);
+            height: 30px;
+            width: 60px;
+            text-align: center;
+            border-radius: 10px;
+        }
+        box-shadow:0px 0px 10px black;
+        p{
+            margin-top: 0px;
+            color: red;
+        }
+        #SuccessMessage{
+            color: green;
+            text-align: center;
+        }
+       }
+    </style>
+</head>
+<body>
+    <form id="form">
+        <h1>Registration Page</h1>
+
+        <label>Enter Your Name : </label><br>
+        <input id="name" type="text" placeholder="eg. John Doe"><br>
+        <p id="err1"></p>
+
+        <label>Enter Your Mobile Number : </label><br>
+        <input id="Mob" type="tel" placeholder="+91 8787878787"><br>
+        <p id="err2"></p>
+
+        <label>Enter Email : </label><br>
+        <input id="email" type="email" placeholder="abc@gmail.com"><br>
+        <p id="err3"></p>
+
+        <label>Enter Password</label><br>
+        <input id="pass" type="password"><br>
+        <p id="err4"></p>
+
+        <button type="button" onclick="SubmitCheck()">Submit</button>
+        <p id="SuccessMessage"></p>
+    </form>
+
+    <script>
+        function SubmitCheck(){
+            let name = document.getElementById("name").value.trim();
+            let mob = document.getElementById("Mob").value.trim();
+            let email = document.getElementById("email").value.trim();
+            let pass = document.getElementById("pass").value;
+
+            let err1 = document.getElementById("err1");
+            let err2 = document.getElementById("err2");
+            let err3 = document.getElementById("err3");
+            let err4 = document.getElementById("err4");
+            let SuccessMsg = document.getElementById("SuccessMessage")
+
+            err1.textContent = "";
+            err2.textContent = "";
+            err3.textContent = "";
+            err4.textContent = "";
+            SuccessMsg.textContent = "";
+
+            let regexName = /^[A-Z][a-z]+\s[A-Z][a-z]+\s[A-Z][a-z]+$/
+            let regexMob = /^[6-9]\d{9}$/
+            let regexemail = /^[a-z0-9]+@gmail.com$/
+            let regesPass = /^[A-Za-z0-9@#$_^*!%&.?]{6,12}$/
+
+            let condition1 = regexName.test(name); 
+            let condition2 = regexMob.test(mob);
+            let condition3 = regexemail.test(email);
+            let condition4 = regesPass.test(pass);
+            
+            if(!condition1){
+                err1.textContent = "Enter Name In Given Format";
+            }
+            if(!condition2){
+                err2.textContent = "Enter Valid Mobile Number";
+            }
+            if(!condition3){
+                err3.textContent = "Email in Incorrect format";
+            }
+            if(!condition4){
+                err4.textContent = "Password Must Contain 6-12 characters(atleast 1 -> Capital Alphabet,Small Alphabet,Special Character,Number)";
+            }
+            if(condition1 && condition2 && condition3 && condition4){
+                SuccessMsg.textContent = "Registration Successful";
+            }
+        }
+    </script>
+</body>
+</html> 
