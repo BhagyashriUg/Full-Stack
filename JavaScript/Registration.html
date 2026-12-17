@@ -1,123 +1,243 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-    <style>
-        body{
-                background-image:linear-gradient(rgb(16, 77, 134),skyblue);
-                min-height: 100vh;
-            }
-       #form{
-        background-color: rgb(255, 255, 255);
-        margin-top: 150px;
-        border: 1px solid black;
-        width: 400px;
-        margin-left: 450px;
-        border-radius: 20px;
-        padding: 10px;
-        h1{
-            text-align: center;
-        }
-        input{
-            width: 380px;
-            margin-bottom: 5px;
-            height: 20px;
-        }
-        button{
-            margin-left: 160px;
-            margin-top: 10px;
-            color: black;
-            font: bold;
-            background-color: 
-            rgb(183, 215, 231);
-            height: 30px;
-            width: 60px;
-            text-align: center;
-            border-radius: 10px;
-        }
-        box-shadow:0px 0px 10px black;
-        p{
-            margin-top: 0px;
-            color: red;
-        }
-        #SuccessMessage{
-            color: green;
-            text-align: center;
-        }
-       }
-    </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Join Us</title>
+
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #eee6dc;
+    font-family: Arial, sans-serif;
+    padding: 20px;
+}
+
+.container {
+    width: 850px;
+    max-width: 100%;
+    display: flex;
+    background: #fffaf4;
+    border: 1px solid #d7c7b8;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 8px 8px 0px #d8c6b5;
+}
+
+.left {
+    width: 42%;
+    background: #713d42;
+    color: #fffaf4;
+    padding: 35px 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+
+.left h1 {
+    font-family: Georgia, serif;
+    font-size: 42px;
+    font-weight: normal;
+}
+
+.decoration {
+    font-size: 22px;
+    margin-top: 25px;
+    color: #e9b6a5;
+}
+
+.right {
+    width: 58%;
+    padding: 30px 40px;
+    background: #fffaf4;
+}
+
+.right h2 {
+    font-family: Georgia, serif;
+    font-size: 32px;
+    font-weight: normal;
+    color: #713d42;
+    margin: 25px 0 5px;
+}
+
+.subtitle {
+    font-size: 12px;
+    color: #a9998c;
+    margin-bottom: 25px;
+}
+
+label {
+    color: #674e48;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+input {
+    width: 100%;
+    height: 38px;
+    padding: 10px;
+    margin-top: 7px;
+    margin-bottom: 3px;
+    background: #f7f0e9;
+    border: 1px solid #e2d5c9;
+    border-radius: 5px;
+    outline: none;
+    transition: 0.3s;
+}
+
+
+input::placeholder {
+    color: #b8a99b;
+}
+
+.error {
+    color: #c15e5e;
+    font-size: 10px;
+    margin: 3px 0 10px;
+    line-height: 1.4;
+}
+
+button {
+    display: block;
+    width: 100%;
+    height: 42px;
+    margin-top: 15px;
+    color: white;
+    background: #713d42;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+    font-size: 11px;
+    letter-spacing: 1px;
+}
+
+button:hover {
+    background: #35050b;
+}
+
+#SuccessMessage {
+    color: #64866a;
+    text-align: center;
+    font-size: 12px;
+    margin-top: 12px;
+}
+
+</style>
 </head>
+
 <body>
-    <form id="form">
-        <h1>Registration Page</h1>
 
-        <label>Enter Your Name : </label><br>
-        <input id="name" type="text" placeholder="eg. John Doe"><br>
-        <p id="err1"></p>
+<div class="container">
 
-        <label>Enter Your Mobile Number : </label><br>
-        <input id="Mob" type="tel" placeholder="+91 8787878787"><br>
-        <p id="err2"></p>
+    <div class="left">
 
-        <label>Enter Email : </label><br>
-        <input id="email" type="email" placeholder="abc@gmail.com"><br>
-        <p id="err3"></p>
+        <div>
+            <h1>Join Us<br>On Our <span>journey.</span></h1>
+            <div class="decoration">🌸 🌟 💖</div>
+        </div>
+    </div>
 
-        <label>Enter Password</label><br>
-        <input id="pass" type="password"><br>
-        <p id="err4"></p>
+    <div class="right">
+        <h2>Create Account.</h2>
+        <div class="subtitle">
+            Fill in your details to get started ♡
+        </div>
 
-        <button type="button" onclick="SubmitCheck()">Submit</button>
-        <p id="SuccessMessage"></p>
-    </form>
+        <form id="form">
+            <label>YOUR NAME</label>
+            <input id="name" type="text" placeholder="eg. John Doe Smith">
+            <p class="error" id="err1"></p>
 
-    <script>
-        function SubmitCheck(){
-            let name = document.getElementById("name").value.trim();
-            let mob = document.getElementById("Mob").value.trim();
-            let email = document.getElementById("email").value.trim();
-            let pass = document.getElementById("pass").value;
+            <label>MOBILE NUMBER</label>
+            <input id="Mob" type="tel" placeholder="9876543210">
+            <p class="error" id="err2"></p>
 
-            let err1 = document.getElementById("err1");
-            let err2 = document.getElementById("err2");
-            let err3 = document.getElementById("err3");
-            let err4 = document.getElementById("err4");
-            let SuccessMsg = document.getElementById("SuccessMessage")
+            <label>EMAIL ADDRESS</label>
+            <input id="email" type="email" placeholder="abc@gmail.com">
+            <p class="error" id="err3"></p>
 
-            err1.textContent = "";
-            err2.textContent = "";
-            err3.textContent = "";
-            err4.textContent = "";
-            SuccessMsg.textContent = "";
+            <label>PASSWORD</label>
+            <input id="pass" type="password" placeholder="Create a password">
+            <p class="error" id="err4"></p>
 
-            let regexName = /^[A-Z][a-z]+\s[A-Z][a-z]+\s[A-Z][a-z]+$/
-            let regexMob = /^[6-9]\d{9}$/
-            let regexemail = /^[a-z0-9]+@gmail.com$/
-            let regesPass = /^[A-Za-z0-9@#$_^*!%&.?]{6,12}$/
+            <button type="button" onclick="SubmitCheck()">
+                CREATE MY ACCOUNT &nbsp; →
+            </button>
 
-            let condition1 = regexName.test(name); 
-            let condition2 = regexMob.test(mob);
-            let condition3 = regexemail.test(email);
-            let condition4 = regesPass.test(pass);
-            
-            if(!condition1){
-                err1.textContent = "Enter Name In Given Format";
-            }
-            if(!condition2){
-                err2.textContent = "Enter Valid Mobile Number";
-            }
-            if(!condition3){
-                err3.textContent = "Email in Incorrect format";
-            }
-            if(!condition4){
-                err4.textContent = "Password Must Contain 6-12 characters(atleast 1 -> Capital Alphabet,Small Alphabet,Special Character,Number)";
-            }
-            if(condition1 && condition2 && condition3 && condition4){
-                SuccessMsg.textContent = "Registration Successful";
-            }
-        }
-    </script>
+            <p id="SuccessMessage"></p>
+
+        </form>
+    </div>
+</div>
+
+<script>
+
+function SubmitCheck() {
+
+    let name = document.getElementById("name").value.trim();
+    let mob = document.getElementById("Mob").value.trim();
+    let email = document.getElementById("email").value.trim();
+    let pass = document.getElementById("pass").value;
+
+    let err1 = document.getElementById("err1");
+    let err2 = document.getElementById("err2");
+    let err3 = document.getElementById("err3");
+    let err4 = document.getElementById("err4");
+    let SuccessMsg = document.getElementById("SuccessMessage");
+
+    err1.textContent = "";
+    err2.textContent = "";
+    err3.textContent = "";
+    err4.textContent = "";
+    SuccessMsg.textContent = "";
+
+    let regexName = /^[A-Z][a-z]+\s[A-Z][a-z]+\s[A-Z][a-z]+$/;
+    let regexMob = /^[6-9]\d{9}$/;
+    let regexemail = /^[a-z0-9]+@gmail\.com$/;
+    let regexPass = /^(?=.*[A-Z])(?=.*[a-z])(?=.*\d)(?=.*[@#$_^*!%&.?])[A-Za-z\d@#$_^*!%&.?]{6,12}$/;
+
+    let condition1 = regexName.test(name);
+    let condition2 = regexMob.test(mob);
+    let condition3 = regexemail.test(email);
+    let condition4 = regexPass.test(pass);
+
+    if (!condition1) {
+        err1.textContent = "Enter name in correct format";
+    }
+
+    if (!condition2) {
+        err2.textContent = "Enter valid mobile number";
+    }
+
+    if (!condition3) {
+        err3.textContent = "Enter valid Gmail address";
+    }
+
+    if (!condition4) {
+        err4.textContent = "Password needs uppercase, lowercase, number and special character (6-12 characters)";
+    }
+
+    if (condition1 && condition2 && condition3 && condition4) {
+        SuccessMsg.textContent = "You're all set! Registration Successful ♡";
+    }
+
+}
+
+</script>
+
 </body>
-</html> 
+</html>
