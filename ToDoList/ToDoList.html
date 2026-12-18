@@ -41,7 +41,7 @@
             #section1{
                 float: left;
                 padding: 20px;
-                border: 1px solid black;
+                border: 1px solid rgb(201, 183, 238);
                 border-radius: 10px;
                 width: 25%;
                 #catImg{
@@ -57,15 +57,16 @@
                     margin-right: 30px;
                 }
                 #LowerSubsection1{
-                    border: 1px solid black;
+                    border: 1px solid rgb(179, 175, 175);
                     border-radius: 20px;
-                    background-color: rgb(210, 197, 224);
+                    background-color: rgb(202, 180, 225);
                     
 
                 }
             }
             #section2{
-                border: 1px solid black;
+                background-color: lavender;
+                border: 1px solid rgb(224, 204, 227);
                 border-radius: 20px;
                 padding: 20px;
                 width: 590px;
@@ -83,11 +84,28 @@
                     margin-left: 25px;
                 }
                 #TasksList{
+                    background-color: rgb(237, 237, 245);
                     padding: 20px;
-                    border: 1px solid black;
+                    border: 1px solid rgb(249, 241, 250);
                     border-radius: 10px;
                     margin-top: 230px;
                     width: 550px;
+                    
+                    #TaskTable{
+                        width: 100%;
+                        font-weight: bold;
+                        font-size: 18px;
+                        #TaskRows{
+                            td{
+                                width: 100px;
+                            }
+                        }
+                    }
+
+                    #TaskInput{
+                        height: 30px;
+                        width: 200px;
+                    }
                     p{
                         margin-top: 20px;
                         width: 150px;
@@ -95,9 +113,14 @@
                         font-weight: bold;
                         font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
                     }
-                    button{
+                    #AddButton{
                         margin-top: 20px;
                         color: beige;
+                        height: 30px;
+                        width: 30px;
+                        background-color: purple;
+                        border-radius: 5px;
+                        font-weight: bold;
                     }
                     input{
                         margin-left: 150px;
@@ -110,12 +133,18 @@
                         margin-top: 0px;
                         width: 200px;
                     }
+                    #lasttext{
+                        margin-left: 200px;
+                        font-weight: bold;
+                        font-size: small;
+                    }
                 }
             }
             #section3{
-                float: right;
-                margin: 30px;
-                margin-top: -300px;
+                position: absolute;
+                top: 120px;
+                right: 20px;
+                margin: 0;
                 padding: 10px;
                 h3,p{
                     text-align: center;
@@ -123,30 +152,30 @@
                 button{
                     margin-left: 25%;
                     color: white;
+                    background-color: purple;
+                    border-radius: 5px;
+                    font-weight: bold;
                 }
                 #subpart1{
+                    border: 1px solid rgb(232, 208, 229);
+                    background-color: #efd3ee;
                     padding: 10px;
                     border-radius: 20px;
-                    border: 1px solid black;
                     width: 250px;
                 }
                 #subpart2{
                     margin-top: 15px;
                     padding: 10px;
                     border-radius: 20px;
-                    border: 1px solid black;
+                    border: 1px solid rgb(232, 208, 229);
+                    background-color: #e6bbe4;
                 }
             }
             button{
-                background-color: purple;
-                border-radius: 5px;
-                font-weight: bold;
+                background-color: rgb(206, 108, 108);
+                border-radius: 20px;
             }
         }
-        #main > p {
-                clear: both;
-                text-align: center;
-            }
     </style>
 </head>
 <body>
@@ -157,7 +186,7 @@
                 <h5>Plan > Focus > Achieve</h5>
             </div>
             <div id="headerRight">
-             <!-- Toggle    -->
+             <!-- Toggle -->
             </div>
         </div>
         <div id="section1">
@@ -171,7 +200,7 @@
 
         <div id="section2">
             <div id="timer">
-                <p>⏱️ Focus Timer</p>
+                <h3>⏱️ Focus Timer</h3>
             </div>
             <div id="text">
                 <p>Pomodoro Technique</p>
@@ -189,6 +218,7 @@
 
                     </tbody>
                 </table>
+                <p id="lasttext">-- You've got this 💜 --</p>
             </div>
         </div>
 
@@ -212,7 +242,7 @@
                 <button type="button">Start Break (5 min)</button>
             </div>
         </div>
-        <p>-- You've got this 💜 --</p>
+        
     </div>
     <script>
         function AddTask(){
@@ -222,14 +252,44 @@
                 err1.textContent = "Please Enter Task First";
                 return;
             }
-            err1.textContent = "";
-            
+            err1.textContent = ""; 
+
             let table = document.getElementById("TaskRows");
             let row = document.createElement("tr");
+
+            let checkCell = document.createElement("td");
+            let check = document.createElement("input");
+            check.type = "checkbox";
+            checkCell.appendChild(check);
+
             let cell = document.createElement("td");
+            row.appendChild(checkCell);
             cell.textContent = a;
             row.appendChild(cell);
+
+
+             check.addEventListener("change",function(){
+                if(check.checked){
+                    cell.style.textDecoration = "line-through";
+                    cell.style.opacity = "0.5";
+                }
+                else{
+                    cell.style.textDecoration = "none";
+                    cell.style.opacity = "1";
+                }
+            });
+
+            let DeleteTask = document.createElement("td");
+            let Delete = document.createElement("button");
+            Delete.textContent = "Delete";
+            Delete.onclick = function(){
+                row.remove();
+            }
+            DeleteTask.appendChild(Delete);
+            row.appendChild(DeleteTask);
+
             table.appendChild(row);
+            document.getElementById("TaskInput").value = "";
         }
     </script>
 </body>

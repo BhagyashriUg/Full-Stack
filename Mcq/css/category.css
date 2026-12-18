@@ -1,0 +1,68 @@
+        body{
+            background-image: url(../images/Image2.png);
+        }
+        #main{
+            margin-top: 100px;
+            text-align: center;
+            h1{
+                color: rgb(0, 0, 0);
+                font-weight: bold;
+                font-size: 50px;
+            }
+            h4{
+                margin: 0px;
+                font-size: 20px;
+            }
+            img{
+                width: 100px;
+            }
+            #images{
+                display: flex;
+                margin-left: 25%;
+                h2{
+                    font-family: cursive;
+                }
+            }
+            #BollywoodHits{
+                background: linear-gradient(to right,rgb(247, 148, 209),rgb(195, 89, 177));
+                border-radius: 20px;
+                margin: 20px;
+                float: left;
+                border: 1px solid rgb(216, 149, 200);
+                width: 200px;
+                
+            }
+            #PunjabiBeats{
+                background: linear-gradient(to left,rgb(195, 122, 224),rgb(132, 69, 162));
+                border-radius: 20px;
+                margin: 20px;
+                border: 1px solid rgb(193, 114, 194);
+                width: 200px;
+            }
+            #RomanticSongs{
+                background: linear-gradient(to right,rgb(228, 137, 189),rgb(180, 37, 123));
+                border-radius: 20px; 
+                margin: 20px;
+                float: right;
+                border: 1px solid rgb(234, 147, 147);
+                width: 200px;
+            }
+            #RomanticSongs:hover{
+                background: linear-gradient(to left,rgb(228, 137, 189),rgb(180, 37, 123));
+                cursor: pointer;
+                transform: scale(1.05);
+                box-shadow: 0 8px 9px rebeccapurple;
+            }
+            #PunjabiBeats:hover{
+                background: linear-gradient(to right,rgb(195, 122, 224),rgb(132, 69, 162));
+                cursor: pointer;
+                transform: scale(1.05);
+                box-shadow: 0 8px 9px rebeccapurple;
+            }   
+            #BollywoodHits:hover{
+                background: linear-gradient(to left,rgb(247, 148, 209),rgb(195, 89, 177));
+                cursor: pointer;
+                transform: scale(1.05);
+                box-shadow: 0 8px 9px rebeccapurple;
+            }
+        }
