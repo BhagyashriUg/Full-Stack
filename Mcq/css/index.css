@@ -4,7 +4,8 @@
         #main{
             text-align: center;
             float: right;
-            margin: 220px;
+            margin-right: 300px;
+            margin-top: 150px;
             h1{
                 font-size: 60px;
             }

@@ -1,0 +1,43 @@
+        body{
+            background-image: url(../images/image3.png);
+        }
+        #main{
+            audio{
+                width : 25%;
+            }
+            color: wheat;
+            ul{
+                list-style: none;
+            }
+            h4{
+                text-align: center;
+            }
+            h3{
+                color: rgb(227, 227, 116);
+                font-size: 30px;
+            }
+            p{
+                font-size: 20px;
+            }
+            label{
+                font-size: 18px;
+            }
+        }
+        #Bollywoodquiz,#Punjabiquiz,#Romanticquiz{
+            display: none;
+        }
+        #ChannaMereyaQuiz,#LagJaGaleQuiz,#GudNaalQuiz,#MundianQuiz,#IshqaQuiz,#TumHiHoQuiz{
+            display: none;
+            text-align: center;
+        }
+        li{
+            text-align: left;
+            margin-left: 15%;
+        }
+        .question{
+            border: 1px solid lavender;
+            background-color: linear-gradient(to left, pink,brown);
+            width: 35%;
+            margin-left: 32.5%;
+            margin-top: 50px;
+        }
