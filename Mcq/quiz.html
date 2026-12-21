@@ -19,20 +19,20 @@
                 <div class="question">
                     <p>1. Who is the singer of Channa Mereya?</p>
                     <ul>
-                        <li><label><input type="radio" name="cm1"> Arijit Singh</label></li>
-                        <li><label><input type="radio" name="cm1"> Atif Aslam</label></li>
-                        <li><label><input type="radio" name="cm1"> Sonu Nigam</label></li>
-                        <li><label><input type="radio" name="cm1"> Jubin Nautiyal</label></li>
+                        <li><label><input type="radio" name="cm1" value="Arijit Singh" data-correct="true"> Arijit Singh</label></li>
+                        <li><label><input type="radio" name="cm1" value="Atif Aslam"> Atif Aslam</label></li>
+                        <li><label><input type="radio" name="cm1" value="Sonu Nigam"> Sonu Nigam</label></li>
+                        <li><label><input type="radio" name="cm1" value="Jubin Nautiyal"> Jubin Nautiyal</label></li>
                     </ul>
                 </div>
 
                 <div class="question">
                     <p>2. Which movie features this song?</p>
                     <ul>
-                        <li><label><input type="radio" name="cm2"> Aashiqui 2</label></li>
-                        <li><label><input type="radio" name="cm2"> Ae Dil Hai Mushkil</label></li>
-                        <li><label><input type="radio" name="cm2"> Tamasha</label></li>
-                        <li><label><input type="radio" name="cm2"> Rockstar</label></li>
+                        <li><label><input type="radio" name="cm2" value="Aashiqui 2"> Aashiqui 2</label></li>
+                        <li><label><input type="radio" name="cm2" value="Ae Dil Hai Mushkil" data-correct="true"> Ae Dil Hai Mushkil</label></li>
+                        <li><label><input type="radio" name="cm2" value="Tamasha"> Tamasha</label></li>
+                        <li><label><input type="radio" name="cm2" value="Rockstar"> Rockstar</label></li>
                     </ul>
                 </div>
 
@@ -41,9 +41,14 @@
                     <ul>
                         <li><label><input type="radio" name="cm3"> Anger</label></li>
                         <li><label><input type="radio" name="cm3"> Celebration</label></li>
-                        <li><label><input type="radio" name="cm3"> Heartbreak and farewell</label></li>
+                        <li><label><input type="radio" name="cm3" data-correct="true"> Heartbreak and farewell</label></li>
                         <li><label><input type="radio" name="cm3"> Comedy</label></li>
                     </ul>
+                </div>
+                <div class="quiz-nav">
+                    <button type="button" class="prevbtn">Previous</button>
+                    <button type="button" class="nxtbtn">Next</button>
+                    <button type="button" class="submitbtn" style="display: none;">Submit</button>
                 </div>
             </div>
             <div id="LagJaGaleQuiz">
@@ -57,7 +62,7 @@
                     <p>1. Who sang the original version?</p>
                     <ul>
                         <li><label><input type="radio" name="lj1"> Asha Bhosle</label></li>
-                        <li><label><input type="radio" name="lj1"> Lata Mangeshkar</label></li>
+                        <li><label><input type="radio" name="lj1" data-correct="true"> Lata Mangeshkar</label></li>
                         <li><label><input type="radio" name="lj1"> Shreya Ghoshal</label></li>
                         <li><label><input type="radio" name="lj1"> Alka Yagnik</label></li>
                     </ul>
@@ -67,7 +72,7 @@
                     <p>2. Which movie features this song?</p>
                     <ul>
                         <li><label><input type="radio" name="lj2"> Mughal-E-Azam</label></li>
-                        <li><label><input type="radio" name="lj2"> Woh Kaun Thi?</label></li>
+                        <li><label><input type="radio" name="lj2" data-correct="true"> Woh Kaun Thi?</label></li>
                         <li><label><input type="radio" name="lj2"> Guide</label></li>
                         <li><label><input type="radio" name="lj2"> Pakeezah</label></li>
                     </ul>
@@ -78,9 +83,14 @@
                     <ul>
                         <li><label><input type="radio" name="lj3"> Fear</label></li>
                         <li><label><input type="radio" name="lj3"> Friendship</label></li>
-                        <li><label><input type="radio" name="lj3"> Love and longing</label></li>
+                        <li><label><input type="radio" name="lj3" data-correct="true"> Love and longing</label></li>
                         <li><label><input type="radio" name="lj3"> Excitement</label></li>
                     </ul>
+                </div>
+                <div class="quiz-nav">
+                    <button type="button" class="prevbtn">Previous</button>
+                    <button type="button" class="nxtbtn">Next</button>
+                    <button type="button" class="submitbtn" style="display: none;">Submit</button>
                 </div>
             </div>
         </div>
@@ -97,7 +107,7 @@
                     <p>1. Which language is associated with this song?</p>
                     <ul>
                         <li><label><input type="radio" name="gn1"> Hindi</label></li>
-                        <li><label><input type="radio" name="gn1"> Punjabi</label></li>
+                        <li><label><input type="radio" name="gn1" data-correct="true"> Punjabi</label></li>
                         <li><label><input type="radio" name="gn1"> Marathi</label></li>
                         <li><label><input type="radio" name="gn1"> Bengali</label></li>
                     </ul>
@@ -106,7 +116,7 @@
                 <div class="question">
                     <p>2. Which musical tradition is associated with this song?</p>
                     <ul>
-                        <li><label><input type="radio" name="gn2"> Punjabi folk</label></li>
+                        <li><label><input type="radio" name="gn2" data-correct="true"> Punjabi folk</label></li>
                         <li><label><input type="radio" name="gn2"> Western opera</label></li>
                         <li><label><input type="radio" name="gn2"> Classical jazz</label></li>
                         <li><label><input type="radio" name="gn2"> Electronic trance</label></li>
@@ -118,9 +128,14 @@
                     <ul>
                         <li><label><input type="radio" name="gn3"> Salt</label></li>
                         <li><label><input type="radio" name="gn3"> Sugarcane</label></li>
-                        <li><label><input type="radio" name="gn3"> Jaggery</label></li>
+                        <li><label><input type="radio" name="gn3" data-correct="true"> Jaggery</label></li>
                         <li><label><input type="radio" name="gn3"> Milk</label></li>
                     </ul>
+                </div>
+                <div class="quiz-nav">
+                    <button type="button" class="prevbtn">Previous</button>
+                    <button type="button" class="nxtbtn">Next</button>
+                    <button type="button" class="submitbtn" style="display: none;">Submit</button>
                 </div>
             </div>
             <div id="MundianQuiz">
@@ -133,7 +148,7 @@
                     <p>1. Who is the artist behind this famous track?</p>
                     <ul>
                         <li><label><input type="radio" name="mb1"> Diljit Dosanjh</label></li>
-                        <li><label><input type="radio" name="mb1"> Panjabi MC</label></li>
+                        <li><label><input type="radio" name="mb1" data-correct="true"> Panjabi MC</label></li>
                         <li><label><input type="radio" name="mb1"> Badshah</label></li>
                         <li><label><input type="radio" name="mb1"> Guru Randhawa</label></li>
                     </ul>
@@ -142,7 +157,7 @@
                 <div class="question">
                     <p>2. Which music style is prominent in this song?</p>
                     <ul>
-                        <li><label><input type="radio" name="mb2"> Bhangra</label></li>
+                        <li><label><input type="radio" name="mb2" data-correct="true"> Bhangra</label></li>
                         <li><label><input type="radio" name="mb2"> Classical opera</label></li>
                         <li><label><input type="radio" name="mb2"> Country music</label></li>
                         <li><label><input type="radio" name="mb2"> Blues</label></li>
@@ -153,10 +168,15 @@
                     <p>3. What is the main language of the song?</p>
                     <ul>
                         <li><label><input type="radio" name="mb3"> Gujarati</label></li>
-                        <li><label><input type="radio" name="mb3"> Punjabi</label></li>
+                        <li><label><input type="radio" name="mb3" data-correct="true"> Punjabi</label></li>
                         <li><label><input type="radio" name="mb3"> Tamil</label></li>
                         <li><label><input type="radio" name="mb3"> Bengali</label></li>
                     </ul>
+                </div>
+                <div class="quiz-nav">
+                    <button type="button" class="prevbtn">Previous</button>
+                    <button type="button" class="nxtbtn">Next</button>
+                    <button type="button" class="submitbtn" style="display: none;">Submit</button>
                 </div>
             </div>
         </div>
@@ -172,7 +192,7 @@
                     <p>1. What is the main theme of the song?</p>
                     <ul>
                         <li><label><input type="radio" name="ishqa1"> Friendship</label></li>
-                        <li><label><input type="radio" name="ishqa1"> Love</label></li>
+                        <li><label><input type="radio" name="ishqa1" data-correct="true"> Love</label></li>
                         <li><label><input type="radio" name="ishqa1"> Patriotism</label></li>
                         <li><label><input type="radio" name="ishqa1"> Celebration</label></li>
                     </ul>
@@ -181,7 +201,7 @@
                 <div class="question">
                     <p>2. What mood does the song create?</p>
                     <ul>
-                        <li><label><input type="radio" name="ishqa2"> Romantic</label></li>
+                        <li><label><input type="radio" name="ishqa2" data-correct="true"> Romantic</label></li>
                         <li><label><input type="radio" name="ishqa2"> Scary</label></li>
                         <li><label><input type="radio" name="ishqa2"> Funny</label></li>
                         <li><label><input type="radio" name="ishqa2"> Energetic</label></li>
@@ -193,9 +213,14 @@
                     <ul>
                         <li><label><input type="radio" name="ishqa3"> Anger</label></li>
                         <li><label><input type="radio" name="ishqa3"> Fear</label></li>
-                        <li><label><input type="radio" name="ishqa3"> Deep love and affection</label></li>
+                        <li><label><input type="radio" name="ishqa3" data-correct="true"> Deep love and affection</label></li>
                         <li><label><input type="radio" name="ishqa3"> Jealousy</label></li>
                     </ul>
+                </div>
+                <div class="quiz-nav">
+                    <button type="button" class="prevbtn">Previous</button>
+                    <button type="button" class="nxtbtn">Next</button>
+                    <button type="button" class="submitbtn" style="display: none;">Submit</button>
                 </div>
             </div>
             <div id="TumHiHoQuiz">
@@ -207,7 +232,7 @@
                 <div class="question">
                     <p>1. Who is the singer of Tum Hi Ho?</p>
                     <ul>
-                        <li><label><input type="radio" name="th1"> Arijit Singh</label></li>
+                        <li><label><input type="radio" name="th1" data-correct="true"> Arijit Singh</label></li>
                         <li><label><input type="radio" name="th1"> Atif Aslam</label></li>
                         <li><label><input type="radio" name="th1"> Sonu Nigam</label></li>
                         <li><label><input type="radio" name="th1"> Mohit Chauhan</label></li>
@@ -218,7 +243,7 @@
                     <p>2. Which movie features this song?</p>
                     <ul>
                         <li><label><input type="radio" name="th2"> Ek Villain</label></li>
-                        <li><label><input type="radio" name="th2"> Aashiqui 2</label></li>
+                        <li><label><input type="radio" name="th2" data-correct="true"> Aashiqui 2</label></li>
                         <li><label><input type="radio" name="th2"> Rockstar</label></li>
                         <li><label><input type="radio" name="th2"> Sanam Teri Kasam</label></li>
                     </ul>
@@ -229,25 +254,19 @@
                     <ul>
                         <li><label><input type="radio" name="th3"> Friendship</label></li>
                         <li><label><input type="radio" name="th3"> Patriotism</label></li>
-                        <li><label><input type="radio" name="th3"> Deep romantic devotion</label></li>
+                        <li><label><input type="radio" name="th3" data-correct="true"> Deep romantic devotion</label></li>
                         <li><label><input type="radio" name="th3"> Celebration</label></li>
                     </ul>
+                </div>
+                <div class="quiz-nav">
+                    <button type="button" class="prevbtn">Previous</button>
+                    <button type="button" class="nxtbtn">Next</button>
+                    <button type="button" class="submitbtn" style="display: none;">Submit</button>
                 </div>
             </div>
         </div>
     </div>
 
-    <script>
-        let category = localStorage.getItem("category")?.trim();
-        let SelectedCategory = document.getElementById(category+"quiz");
-        if(SelectedCategory){
-            SelectedCategory.style.display = "block";
-            let songs = SelectedCategory.querySelectorAll(":scope>div")
-            let random = Math.floor(Math.random() * songs.length);
-            let SelectedSong = songs[random];
-            SelectedSong.style.display = "block";
-        }
-        
-    </script>
+    <script src="js/quiz.js"></script>
 </body>
 </html>

@@ -4,13 +4,30 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
-    <style>
-        body{
-            background-image: url(images/Trophy.png);
-        }
-    </style>
+    <link rel="stylesheet" href="css/result.css">
 </head>
 <body>
-    
+    <div id="main">
+        <h1>Quiz Completed !</h1>
+        <h4>Here are Your results : </h4>
+        <div id="totalquestion">
+            <h2 id="totalnum"></h2>
+            <h3>Total Questions</h3>
+        </div>
+        <div id="correctAns">
+            <h2 id="correctnum"></h2>
+            <h3>Correct</h3>
+        </div>
+        <div id="WrongAns">
+            <h2 id="wrongnum"></h2>
+            <h3>Wrong</h3>
+        </div>
+        <div id="percentage">
+            <h2 id="percentnum"></h2>
+            <h3>Score</h3>
+        </div><br>
+        <button id="replay">Play Again</button>
+    </div>
+    <script src="js/result.js"></script>
 </body>
 </html>

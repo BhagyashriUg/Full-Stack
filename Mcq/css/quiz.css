@@ -5,7 +5,10 @@
             audio{
                 width : 25%;
             }
-            color: wheat;
+            audio::-webkit-media-controls-enclosure{
+                background-color: rgb(238, 219, 114);
+            }
+            color: rgb(251, 237, 211);
             ul{
                 list-style: none;
             }
@@ -35,9 +38,29 @@
             margin-left: 15%;
         }
         .question{
-            border: 1px solid lavender;
-            background-color: linear-gradient(to left, pink,brown);
+            display: none;
+            border-radius: 20px;
+            background: linear-gradient(to left, rgb(129, 84, 253),rgb(204, 48, 221));
             width: 35%;
+            padding: 5px;
             margin-left: 32.5%;
             margin-top: 50px;
         }
+        .question.active{
+            display: block;
+        }
+        .quiz-nav{
+            text-align: center;
+            margin-top: 20px;
+        }
+        .quiz-nav button{
+            cursor: pointer;
+            margin: 5px;
+            padding: 10px;
+            width: 100px;
+            border-radius: 10px;
+            color: aliceblue;
+            font-weight: bold;
+            background : linear-gradient(to left,rgb(115, 29, 112),rgb(232, 35, 130));
+        }
+        

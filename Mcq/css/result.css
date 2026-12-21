@@ -1,0 +1,27 @@
+body{
+            background-image: url(../images/Trophy.png);
+            background-size: 100% auto;
+            background-position: right top 100px center;
+
+            #main{
+                text-align: center;
+                margin-top: 23%;
+                div{
+                    display: inline-block;
+                    margin: 20px;
+                    width: 200px;
+                    background: #c3b8f1;
+                    border-radius: 20px;
+                    padding: 5px;
+                }
+                button{
+                    padding: 5px;
+                    width: 100px;
+                    height: 40px;
+                    border-radius: 10px;
+                    color: rgb(81, 55, 79);
+                    font-weight: bold;
+                    background: linear-gradient(to left , rgb(154, 154, 237),rgb(200, 142, 227));
+                }
+            }
+        }
