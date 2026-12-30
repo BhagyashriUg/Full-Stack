@@ -1,8 +1,7 @@
 #include<stdio.h>
 int Fibonacci(int x){
 	int y = 0, z = 1,f;
-	for(int i=0
-	;i<x;i++){
+	for(int i=0;i<x;i++){
 		printf("%d\t",y);
 		f = y + z;
 		y = z;
