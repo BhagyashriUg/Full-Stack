@@ -1,40 +1,40 @@
 numbers = [40, 10, 30, 20, 10]
 
-print(numbers)
+print("List Printing : ",numbers)
 
 numbers.append(50)
-print(numbers)
+print("After Append : ",numbers)
 
-numbers.extend([60, 70])
-print(numbers)
+numbers.extend([60, 70])#
+print("Extend : ",numbers)
 
-numbers.insert(1, 15)
-print(numbers)
+numbers.insert(1, 15)#index and number to insert
+print("Insert : ",numbers)
 
 numbers.remove(10)
-print(numbers)
+print("Remove : ",numbers)
 
 removed = numbers.pop()
-print(numbers)
-print(removed)
+print("Numbers after pop : ",numbers)
+print("Removed after pop : ",removed)
 
 numbers_copy = numbers.copy()
-numbers_copy.clear()
-print(numbers_copy)
+# numbers_copy.clear()
+print("Numbers copy : ",numbers_copy)
 
-print(numbers.index(30))
+print(numbers.index(30))#index of element
 print(numbers.count(10))
 print(20 in numbers)
 print(100 not in numbers)
 
 numbers.sort()
-print(numbers)
+print("Sorting : ",numbers)
 
 numbers.sort(reverse=True)
-print(numbers)
+print("Reverse Sorting : ",numbers)
 
 numbers.reverse()
-print(numbers)
+print("Reverse : ",numbers)
 
 new_numbers = numbers.copy()
 print(new_numbers)
@@ -46,10 +46,10 @@ print(sum(numbers))
 print(sorted(numbers))
 print(list(reversed(numbers)))
 
-print(numbers[:3])
-print(numbers[-3:])
+print(numbers[:3])#0-2
+print(numbers[-3:])#-3-4
 print(numbers[1:4])
-print(numbers[::2])
+print(numbers[::2])#steps increment or decrement
 print(numbers[::-1])
 
 for item in numbers:

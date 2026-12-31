@@ -9,7 +9,7 @@ print(sample.lower())
 print(sample.capitalize())
 print(sentence.title())
 print(sentence.swapcase())
-print(sample.casefold())               
+print(sample.casefold())#             
 
 print(text.strip())                      
 print(text.lstrip())
