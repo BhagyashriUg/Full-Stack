@@ -4,12 +4,10 @@ def Bill(*args):
     total_amt = 0
     for item,quantity,price in cart:
         total = quantity*price
-        Discount = 20
-        DiscountAmt = (20/100)*total
+        Discount = 10
+        DiscountAmt = (Discount/100)*total
         FinalAmt = total-DiscountAmt
-        print("Item : ",item ,"Quantity : ",quantity,"Price : ",price,"Discount Price : ",DiscountAmt);
-
-        print("Total Amount : ",FinalAmt)
+        print("Item : ",item ," | Quantity : ",quantity," | Price : ",price,"*",quantity ,"=",price*quantity, "| Discount Price : ",FinalAmt);
 
         total_amt += FinalAmt
     
